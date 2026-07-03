@@ -1,0 +1,6 @@
+{
+  "name": "Academic Planner & Hub",
+  "description": "Personalized academic daily planner and resources hub with a Gemini AI Study Buddy chatbot tailored for various engineering branches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
